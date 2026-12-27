@@ -1,0 +1,57 @@
+{
+  "id": "chinese-scenery-dark",
+  "label": "中式美景 · 墨韵夜色",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d1115",
+    "foreground": "#e7e2d8",
+    "primary": "#d4a65a",
+    "primaryForeground": "#14100a",
+    "codeForeground": "#8cc7b8",
+    "sidebar": "#0a0e12",
+    "card": "#151c22e6",
+    "homeGlow": "#d4a65a28",
+    "border": "#d4c9b522",
+    "cardBorder": "#d4a65a33",
+    "link": "#82c0d6",
+    "success": "#7cc69d",
+    "warning": "#e2b464",
+    "error": "#e57b73",
+    "sidebarStrong": "#070a0d",
+    "cardStrong": "#12181ef2",
+    "borderStrong": "#d4c9b540",
+    "cardBorderStrong": "#d4a65a55"
+  },
+  "syntax": {
+    "comment": "#8b959e",
+    "punctuation": "#a6a298",
+    "property": "#8cc7b8",
+    "deleted": "#e57b73",
+    "inserted": "#7cc69d",
+    "tag": "#e08e79",
+    "constant": "#e2b464",
+    "number": "#df9e6b",
+    "string": "#9ac78f",
+    "attrName": "#d4a65a",
+    "builtin": "#7ebbd4",
+    "operator": "#c9b896",
+    "variable": "#e7e2d8",
+    "attrValue": "#9ac78f",
+    "keyword": "#c59ce0",
+    "function": "#82c0d6",
+    "className": "#e5c17b",
+    "regex": "#8cc7b8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gallery/guilin-li-river.jpg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/gallery/guilin-li-river.jpg",
+      "rendering": "auto",
+      "opacity": 0.18
+    }
+  }
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141c24"/>
+      <stop offset="100%" stop-color="#0b1015"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ebd093"/>
+      <stop offset="100%" stop-color="#c48e3c"/>
+    </linearGradient>
+    <linearGradient id="mtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c444c"/>
+      <stop offset="100%" stop-color="#152229"/>
+    </linearGradient>
+    <linearGradient id="mtnNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2f36"/>
+      <stop offset="100%" stop-color="#0d151b"/>
+    </linearGradient>
+    <clipPath id="circleClip">
+      <circle cx="128" cy="128" r="98"/>
+    </clipPath>
+  </defs>
+  <!-- Circular seal frame with ~10% margin -->
+  <circle cx="128" cy="128" r="100" fill="url(#sky)" stroke="url(#gold)" stroke-width="4"/>
+  <g clip-path="url(#circleClip)">
+    <!-- Moon / golden sun -->
+    <circle cx="166" cy="84" r="22" fill="url(#gold)" opacity="0.92"/>
+    <!-- Mist halo -->
+    <ellipse cx="128" cy="146" rx="95" ry="20" fill="#8cc7b8" opacity="0.14"/>
+    <!-- Far misty mountain -->
+    <path d="M20 175 L64 116 L96 142 L134 94 L174 136 L208 112 L240 175 Z" fill="url(#mtnFar)"/>
+    <!-- Near ink peak -->
+    <path d="M20 228 L58 152 L100 176 L146 130 L188 166 L236 144 L240 228 Z" fill="url(#mtnNear)"/>
+    <!-- Golden water ripples -->
+    <path d="M84 190 Q128 184 172 190" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+    <path d="M100 202 Q128 198 156 202" fill="none" stroke="url(#gold)" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+    <!-- Traditional Chinese cinnabar seal stamp -->
+    <rect x="64" y="64" width="22" height="22" rx="3" fill="#c94a42"/>
+    <path d="M70 71 H80 M75 68 V82 M70 77 H80" stroke="#f5ead6" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

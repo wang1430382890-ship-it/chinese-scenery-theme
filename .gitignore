@@ -1,0 +1,6 @@
+.wallpaper-state.json
+*.tmp
+.DS_Store
+Thumbs.db
+assets/gallery/online-*.jpg
+assets/gallery/online-*.webp

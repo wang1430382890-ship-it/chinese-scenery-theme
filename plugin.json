@@ -1,0 +1,18 @@
+{
+  "name": "chinese-scenery-theme",
+  "displayName": "中式美景随机壁纸 (Chinese Scenery)",
+  "version": "1.0.0",
+  "author": {
+    "name": "wang1430382890-ship-it",
+    "url": "https://github.com/wang1430382890-ship-it"
+  },
+  "homepage": "https://github.com/wang1430382890-ship-it/chinese-scenery-theme",
+  "repository": "https://github.com/wang1430382890-ship-it/chinese-scenery-theme",
+  "description": "Atmospheric dark-mode Chinese scenic landscape photography theme for Antigravity. Automatically rotates to a random non-repeating Chinese landscape wallpaper on every new conversation, bundled with a skill to switch scenes, tune opacity, or fetch fresh real-world photos.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "随机换一张新的中式美景壁纸",
+    "把对话页背景透明度调柔和一点",
+    "从网上随机拉取 3 张新的中式实景摄影照片加入图库"
+  ]
+}
